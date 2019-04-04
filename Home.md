@@ -1,5 +1,4 @@
 ![Sweet Power-Response Logo](https://github.com/Asymmetric-InfoSec/Power-Response/raw/master/Extras/PR_Logo.PNG)
-![alt text](https://github.com/Asymmetric-InfoSec/Power-Response/blob/master/Extras/PR_Logo.PNG "Sweet Power-Response Logo")
 
 Drew Schmitt | Matt Weikert | Gavin Prentice
 ________________________________________________________________________________________________
