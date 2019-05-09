@@ -16,3 +16,7 @@ Power-Response is a modular PowerShell Framework for Incident Response. The aim 
 Power-Response was developed to be a robust, flexible, and scalable framework with one job: to be a consolidated framework that allows them to use any plugin (i.e. PowerShell script) to collect data from any interesting endpoint. This means that you can take your scripts that you have been using for years, place them into a location in your plugins directory and you can use that plugin with Power-Response. 
 
 We've given you the template that we use for creating our plugins (it's in the Extras directory). Also, you really can use any plugin that you want. You just need to drop them into a location that is located under the plugins directory. Power-Response will make them all readily available to you in an easy to use menu style framework.
+
+## Power-Response Tutorial and Quick Start 
+
+[Link to Video](https://www.youtube.com/watch?v=BMOyyZsQvPs&t=2s)
