@@ -31,6 +31,6 @@ The `Analyze` plugin that corresponds to the `Hunt` plugin being run will contai
                 ModuleName
             ORDER BY
                 ct ASC    
- "@
+  "@
 
 You can add or remove queries as you would like to. As always, if you have a query that fits well into an `Analyze` plugin, please consider submitting a pull request.
