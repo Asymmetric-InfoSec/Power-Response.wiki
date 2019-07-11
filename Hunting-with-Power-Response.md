@@ -16,7 +16,8 @@ Microsoft's Log Parser is used to analyze the CSV based data that is returned fr
 
 The `Analyze` plugin that corresponds to the `Hunt` plugin being run will contain an array of hash tables which specify what the name of the output will be and the SQL query that will be run against the data. For Example:
 
-`        @{
+`       
+ @{
             Name = 'Stack_ProcessName_ModuleName'
             Query = @"
             SELECT
