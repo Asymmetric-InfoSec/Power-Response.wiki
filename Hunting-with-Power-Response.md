@@ -19,20 +19,35 @@ The `Analyze` plugin that corresponds to the `Hunt` plugin being run will contai
 `       
  @{
             Name = 'Stack_ProcessName_ModuleName'
+
             Query = @"
+
             SELECT
+
                 COUNT(ModuleName, ProcessName) as ct,
+
                 ProcessName,
+
                 ModuleName
+
             INTO
+
                 <File>
+
             FROM
+
                 $DataLocation
+
             GROUP BY
+
                 ProcessName,
+
                 ModuleName
+
             ORDER BY
-                ct ASC    
+
+                ct ASC 
+   
 `
 
 You can add or remove queries as you would like to. As always, if you have a query that fits well into an `Analyze` plugin, please consider submitting a pull request.
