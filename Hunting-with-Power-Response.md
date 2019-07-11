@@ -14,7 +14,7 @@ Running Power-Response in a threat hunting capacity more or less the same proces
 
 Microsoft's Log Parser is used to analyze the CSV based data that is returned from Power-Response. If you have never used Log Parser before, it allows analysts to use a SQL syntax to group, manipulate, and analyze data in a variety of formats. 
 
-The `Analyze` plugin that corresponds to the `Hunt` plugin being run will contain an array of hash tables which specify what the name of the output will be and the SQL query that will be run against the data. For Example:
+The `Analyze` plugin that corresponds to the `Hunt` plugin being run will contain an array of hash tables which specify what the name of the output will be and the SQL query that will be run against the data. For Example, from Analyze-MaliciousProcessDLLs:
 
             Name = 'Stack_ProcessName_ModuleName'
             Query = @"
@@ -31,6 +31,6 @@ The `Analyze` plugin that corresponds to the `Hunt` plugin being run will contai
                 ModuleName
             ORDER BY
                 ct ASC    
-"@
+           "@
 
 You can add or remove queries as you would like to. As always, if you have a query that fits well into an `Analyze` plugin, please consider submitting a pull request.
