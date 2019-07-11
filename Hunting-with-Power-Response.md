@@ -1,6 +1,6 @@
 Power-Response has been adapted to use plugins for threat hunting within a Windows environment. The `Hunt` category of plugin was created to leverage plugins in a hunting capacity. Additionally, analyze plugins have been created to implement automatic analysis of collected threat hunting data using Microsoft's Log Parser utility. 
 
-###Using Power-Response for Hunting###
+### Using Power-Response for Hunting ###
 
 Running Power-Response in a threat hunting capacity more or less the same process, with one exception:
 
@@ -10,7 +10,7 @@ Running Power-Response in a threat hunting capacity more or less the same proces
 4. Run the plugin (analysis will automatically occur when the data is returned)
 5. Review the output and analysis output
 
-###Analyzing Hunt Data with Power-Response###
+### Analyzing Hunt Data with Power-Response ###
 
 Microsoft's Log Parser is used to analyze the CSV based data that is returned from Power-Response. If you have never used Log Parser before, it allows analysts to use a SQL syntax to group, manipulate, and analyze data in a variety of formats. 
 
