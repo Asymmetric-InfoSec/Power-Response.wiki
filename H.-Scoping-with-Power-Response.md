@@ -6,11 +6,11 @@ Running Power-Response in a scoping capacity more or less the same process as a 
 
 1. Leverage the `Import-Items` (formally `Import-Computers`) plugin to import your list of computers (there will likely be many)
 
-Note: `Power-Response_Import-Computers_Template.csv` is located in the `Extras` directory for ease of formatting and ingestion
+`Note`: `Power-Response_Import-Computers_Template.csv` is located in the `Extras` directory for ease of formatting and ingestion
 
 2. Leverage the `Import-Items` plugin to import your list of IOC's for scoping
 
-Note: `Power-Response_Scoping_Template.csv` is located in the `Extras` directory for ease of formatting and ingestion
+`Note`: `Power-Response_Scoping_Template.csv` is located in the `Extras` directory for ease of formatting and ingestion
 
 3. Navigate to the `Scope` plugin that you are interested in running
 
