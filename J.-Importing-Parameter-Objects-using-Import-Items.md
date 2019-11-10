@@ -1,6 +1,6 @@
 `Import-Items` (formally `Import-Computers`) is a plugin that allows analysts to ingest parameter values from a CSV for use in plugins. ComputerNames, Paths, etc. can all be ingested into Power-Response using this plugin. There are two methods that this plugin can be used: basic and advanced.
 
-###The Basic Method
+### The Basic Method
 
 The basic way leverages pre-existing templates for ingestion and allows `Import-Items` to run using its default process. The ingestion templates are located in the `Extras` directory in the root of the Power-Response repository. To ingest parameter values this way, follow these steps:
 
@@ -14,7 +14,7 @@ The basic way leverages pre-existing templates for ingestion and allows `Import-
 
 5. Execute the run command and parameter data ingestion will be completed
 
-####The Advanced Method
+#### The Advanced Method
 
 The `Import-Items` plugin allows for flexibility in the column headers that are used and the parameters they are ingesting for. This allows an analyst to take output from one tool with arbitray header names and ingest it into Power-Response using the the `Import-Items` plugin. The `Import-Items` plugin has the following parameters:
 
