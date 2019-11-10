@@ -1,6 +1,6 @@
 **What is the difference between plugin types?**
 
-Ultimately, the naming convention is mostly to help analysts understand how data is being collection from remote machines. In short, Collect plugins retrieve data only, retrieve plugins retrieve artifacts, triage plugins collect multiple plugins worth of data in a single plugin, and hunt plugins are meant to be used to find evil across multiple targets.
+Ultimately, the naming convention is mostly to help analysts understand how data is being collection from remote machines. In short, Collect plugins retrieve data only, retrieve plugins retrieve artifacts, triage plugins collect multiple plugins worth of data in a single plugin. Hunt, Scope, and Eradicate plugins use a combination of the methods above to achieve their respective goals.
 
 **Can Power-Response be used against offline images?**
 
