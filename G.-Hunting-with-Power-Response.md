@@ -5,9 +5,15 @@ Power-Response has been adapted to use plugins for threat hunting within a Windo
 Running Power-Response in a threat hunting capacity more or less the same process, with one exception:
 
 1. Leverage the `Import-Items` (formally `Import-Computers`) plugin to import your list of computers (there will likely be many) 
+
+Note: `Power-Response_Import-Computers_Template.csv` is located in `Extras`
+
 2. Navigate to the Hunt plugin that you are interested in running
+
 3. Specify a `HuntName` for your hunt (this is to ensure that output is grouped properly for analysis)
+
 4. Run the plugin (analysis will automatically occur when the data is returned)
+
 5. Review the output and analysis output
 
 ### Analyzing Hunt Data with Power-Response ###
