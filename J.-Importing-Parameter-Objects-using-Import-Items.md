@@ -32,6 +32,6 @@ To import parameter data using arbitrary column headers, follow these steps:
 
 3. Set the 'ParameterName` parameter to the parameter that you will be ingesting data for (Ex: ComputerName)
 
-Note: If you do not specify a value for this parameter, it is set to use `$Key` as the default value. If this value does not exist as a Power-Response parameter, you will not ingest the data properly.
+`Note`: If you do not specify a value for this parameter, it is set to use `$Key` as the default value. If this value does not exist as a Power-Response parameter, you will not ingest the data properly.
 
 4. Execute the plugin and your parameter data will be ingested
