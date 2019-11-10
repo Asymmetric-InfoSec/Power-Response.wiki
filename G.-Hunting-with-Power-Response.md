@@ -6,7 +6,7 @@ Running Power-Response in a threat hunting capacity more or less the same proces
 
 1. Leverage the `Import-Items` (formally `Import-Computers`) plugin to import your list of computers (there will likely be many) 
 
-Note: `Power-Response_Import-Computers_Template.csv` is located in `Extras`
+Note: `Power-Response_Import-Computers_Template.csv` is located in the `Extras` directory for ease of formatting and ingestion
 
 2. Navigate to the Hunt plugin that you are interested in running
 
