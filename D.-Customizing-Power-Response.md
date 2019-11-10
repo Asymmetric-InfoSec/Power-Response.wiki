@@ -22,25 +22,43 @@ Description: Determines whether to automatically clear the screen after plugin e
 
 Default Value: `$true`
 
-**4. HashAlgorithm**
+**4. EncryptPassword**
+
+Description: This is the password that is used on all zip archives to prevent exposing analysis systems to malware that may be recovered during data collection.
+
+Default Value: `'infected'`
+
+**5. HashAlgorithm**
 
 Description: Determines which hash algorithm to use for file and data integrity
 
 Default Value: `SHA256`
 
-**5. OutputType**
+**6. OutputType**
 
 Description: Determines the output type for plugins
 
 Default Value: `XML, CSV`
 
-**6. PromptText**
+**7. PromptText**
 
 Description: Controls the Power-Response console prompt 
 
 Default Value: `Power-Response`
 
-**7. ThrottleLimit**
+**8. RemoteStagingDirectory**
+
+Description: This is the directory that will be used on the remote system to stage artifacts before retrieval. 
+
+Default Value: `C:\ProgramData\Power-Response\`
+
+**9. ShowParametersAtStart**
+
+Description: For new analysts or analysts that change core parameters often, this parameter will determine if all parameters in this list are displayed at startup.
+
+Default Value: `$true`
+
+**10. ThrottleLimit**
 
 Description: Controls the maximum number of hosts that will have concurrently established PS Sessions
 
@@ -49,6 +67,8 @@ Default Value: `32`
 ## Path Section
 
 This section controls the default paths for critical Power-Response components.
+
+Note: If the ShowParametersAtStart parameter is set to `$true`, these paths will be displayed at startup
 
 **1. Bin**
 
