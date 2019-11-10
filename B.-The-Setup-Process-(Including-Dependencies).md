@@ -50,6 +50,8 @@ PowerShell (.NET actually) has some native limitations for compression (must be 
 3. Locate the 32bit executable and rename to `7za_x86.exe`
 4. Move both executables to `BIN`
 
+Note: Power-Response plugins will attempt leverage locally installed 7-zip when possible. If 7-zip exists on the remote machine, 7-zip will not be deployed.
+
 #### Eric Zimmerman's Tools
 
 We use the following executables from Eric's tools that can be found at https://ericzimmerman.github.io/#!index.md. Download and place in `BIN`.
